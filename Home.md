@@ -6,7 +6,7 @@ Set up your local repo as follows. This repo will be used for exercises during c
 1. cd into “gitClass” directory
 1. `git branch` - should see one branch
 1. Create local copies of remote branches; run the following commands, one at a time, to do so. 
-       1. `git checkout -b movies origin/movies`
+   1. `git checkout -b movies origin/movies`
        
 1. `git checkout -b foods origin/foods`
 
