@@ -1,0 +1,1 @@
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT7pd11xAPhZ9LKkzH8GFjLY2dzlutNGhSdok539mlO1tPfhjlUFsxyCL614EZ8PqHezh8aF36pQ5sB/embed?start=false&amp;loop=false&amp;delayms=3000" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true" width="480" height="299" frameborder="0"></iframe>
