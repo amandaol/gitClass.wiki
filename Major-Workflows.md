@@ -12,7 +12,7 @@
     * CI/CD release
     * Smaller, average size teams
 
-![](http://www.amandaolsen.com/wp-content/pearson/feature branch workflow.png)
+![](http://www.amandaolsen.com/wp-content/pearson/feature%20branch%20workflow.png)
 
 # Gitflow Workflow
 
