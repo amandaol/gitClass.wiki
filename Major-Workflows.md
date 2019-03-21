@@ -26,6 +26,8 @@ Feature: based off “develop” branch, where new code is developed
 Release: based off the “develop” branch, contains changes ready to release
 Hotfix: based off master branch, used to fix production bugs
 
+![](http://www.amandaolsen.com/wp-content/pearson/gitflow%20workflow.png)
+
 # Forking Workflow
 
 A repo model where each contributor has a public and private repo, and where only the owner of origin decides when contributions can be added to origin.
