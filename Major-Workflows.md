@@ -12,6 +12,8 @@
     * CI/CD release
     * Smaller, average size teams
 
+![](www.amandaolsen.com/wp-content/pearson/feature branch workflow.png)
+
 # Gitflow Workflow
 
 A branching model, which is a variation of the Feature Branch Workflow, but is designed around a strict release schedule
@@ -36,6 +38,8 @@ The branching model is typically based off the Gitflow workflow.
 Best-suited for
 Large, organic teams (including untrusted third-parties) to collaborate securely.
 Public open-source projects
+
+![](http://www.amandaolsen.com/wp-content/pearson/forking%20workflow%20edited.png)
 
 # And which workflow is the best?
 
