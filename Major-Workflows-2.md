@@ -1,1 +1,1 @@
-![](http://www.amandaolsen.com/wp-content/pearson/featureBranchWorkflowSlide.png)
+![](http://www.amandaolsen.com/wp-content/pearson/majorWorkflowsSlides.png)
